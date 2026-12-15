@@ -24,7 +24,7 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 - **Final-Year CSE Undergrad** at Techno International Newtown (MAKAUT), Kolkata.
 - **Core Focus:** High-performance backend architectures, full-stack systems, and production GenAI pipelines (RAG, agentic tools, vector search).
